@@ -11,4 +11,13 @@ export class SingleSubscriber {
 
   subscriberService = inject(Subscribers)
 
+  changeFollowStatus(sub: { name: string; followed: boolean; followsYou: boolean}){
+
+    if(sub.followsYou){
+      sub.followsYou = false;
+    }else{
+      sub.followsYou = true
+    }
+  }
+
 }

@@ -11,9 +11,9 @@
 
         <p>Folgst du?</p>
         @if (sub.followsYou) {
-        <button>jo auf jeden</button>
+        <button (click)="changeFollowStatus(sub)">jo auf jeden</button>
         }@else {
-        <button>nää, auf keinsten alter</button>
+        <button (click)="changeFollowStatus(sub)">bisher nicht</button>
         }
     </div>
 }
