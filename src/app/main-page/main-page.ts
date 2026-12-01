@@ -2,9 +2,10 @@ import { Component } from '@angular/core';
 import { Post, PostComment } from '../interfaces/post';
 import { RouterLink } from '@angular/router';
 import { SinglePost } from './single-post/single-post';
+import { SingleSubscriber } from '../single-subscriber/single-subscriber';
 
 @Component({
-  imports: [RouterLink, SinglePost],
+  imports: [RouterLink, SinglePost, SingleSubscriber],
   selector: 'app-main-page',
   styleUrl: './main-page.scss',
   templateUrl: './main-page.html',

@@ -1,0 +1,19 @@
+@for (sub of subscriberService.subscribers; track $index) {
+    <div class="subs">
+
+        <p>{{sub.name}}</p>
+        <p>Folgt dir?</p>
+        @if (sub.followed) {
+        <button>jo auf jeden</button>
+        }@else {
+        <button>nää, auf keinsten alter</button>
+        }
+
+        <p>Folgst du?</p>
+        @if (sub.followsYou) {
+        <button>jo auf jeden</button>
+        }@else {
+        <button>nää, auf keinsten alter</button>
+        }
+    </div>
+}
